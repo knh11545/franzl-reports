@@ -1,0 +1,25 @@
+{
+    "displayName": "Exemplardaten",
+    "description": "Hole Exemplardaten von Medien",
+    "instructions": "Es kann ein SISIS-Katkey (interne Katalognummer), eine Signatur oder eine Mediennummer eingegeben werden. Die Felder werden mit AND verknüpft. Die Felder können auch leer gelassen werden. Signaturen müssen wie in SISIS eingegeben werden. D.h. für die UBR mit einem Schrägstrich nach dem Lokalkennzeichen. \n\nDie Feldwerte müssen exakt eingegeben werden, außer Signaturen. Signaturen können mit einem Muster (für SQL LIKE)  gesucht werden, d.h. bspw. mit '%' trunkiert werden.",
+    "parameters": [
+        {
+            "name": "param_katkey",
+            "displayName": "Katkey",
+            "type": "integer",
+            "required": false
+        },
+        {
+            "name": "param_signatur",
+            "displayName": "Signatur",
+            "type": "text",
+            "required": false
+        },
+        {
+            "name": "param_mediennummer",
+            "displayName": "Mediennummer",
+            "type": "text",
+            "required": false
+        }
+    ]
+}
